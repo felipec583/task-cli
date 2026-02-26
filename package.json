@@ -1,0 +1,19 @@
+{
+  "name": "cli-task-facl",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx  index.ts"
+  },
+  "bin": {
+    "task-cli": "./dist/index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "tsx": "^4.21.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
+
